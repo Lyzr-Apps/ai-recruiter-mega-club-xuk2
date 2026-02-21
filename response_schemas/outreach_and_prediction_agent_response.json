@@ -1,0 +1,44 @@
+{
+  "agent_name": "Outreach and Prediction Agent",
+  "agent_id": "69995c2a0ab3a50ca24853b3",
+  "description": "Generates personalized HR outreach emails for selected job matches. Calculates interview probability and offer prediction scores based on historical data patterns and match quality.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "outreach_email": {
+        "subject": "string",
+        "body": "string",
+        "recipient_title": "string",
+        "suggested_send_time": "string"
+      },
+      "interview_probability": "number",
+      "interview_confidence": "string",
+      "offer_prediction": "number",
+      "offer_confidence": "string",
+      "follow_up_strategy": "string",
+      "personalization_notes": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "outreach_email": {
+        "subject": "sample string",
+        "body": "sample string",
+        "recipient_title": "sample string",
+        "suggested_send_time": "sample string"
+      },
+      "interview_probability": 0,
+      "interview_confidence": "sample string",
+      "offer_prediction": 0,
+      "offer_confidence": "sample string",
+      "follow_up_strategy": "sample string",
+      "personalization_notes": [
+        "sample string"
+      ]
+    }
+  }
+}

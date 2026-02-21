@@ -1,0 +1,68 @@
+{
+  "agent_name": "Auto-Apply Agent",
+  "agent_id": "69995c2abdf6b4ca4c1bed9b",
+  "description": "Executes safe auto-apply workflow for approved matches: tailors resume, generates cover letter, submits application with throttling, captcha detection, retry logic, and full compliance audit logging.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "session_summary": {
+        "total_processed": "number",
+        "applied": "number",
+        "skipped": "number",
+        "failed": "number",
+        "captcha_blocked": "number"
+      },
+      "applications": [
+        {
+          "job_id": "string",
+          "job_title": "string",
+          "company": "string",
+          "status": "string",
+          "resume_tailored": "boolean",
+          "cover_letter_generated": "boolean",
+          "submitted_at": "string",
+          "compliance_status": "string",
+          "notes": "string"
+        }
+      ],
+      "daily_limit_remaining": "number",
+      "next_scheduled_run": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "session_summary": {
+        "total_processed": 0,
+        "applied": 0,
+        "skipped": 0,
+        "failed": 0,
+        "captcha_blocked": 0
+      },
+      "applications": [
+        {
+          "job_id": "sample string",
+          "job_title": "sample string",
+          "company": "sample string",
+          "status": "sample string",
+          "resume_tailored": false,
+          "cover_letter_generated": false,
+          "submitted_at": "sample string",
+          "compliance_status": "sample string",
+          "notes": "sample string"
+        }
+      ],
+      "daily_limit_remaining": 0,
+      "next_scheduled_run": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

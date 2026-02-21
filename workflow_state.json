@@ -1,0 +1,91 @@
+{
+  "agents": {
+    "resume_intelligence": {
+      "agent_id": "69995c29a4f57aa46126cb62",
+      "name": "Resume Intelligence Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "job_match_coordinator": {
+      "agent_id": "69995c29db37e68c87a52dee",
+      "name": "Job Match Coordinator",
+      "type": "manager",
+      "managed_agents": ["69995bcdbbc45d3372ca0ab4", "69995bcd7929f75fa2684f7a"],
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "job_source_aggregator": {
+      "agent_id": "69995bcdbbc45d3372ca0ab4",
+      "name": "Job Source Aggregator Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "semantic_match": {
+      "agent_id": "69995bcd7929f75fa2684f7a",
+      "name": "Semantic Match Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "outreach_prediction": {
+      "agent_id": "69995c2a0ab3a50ca24853b3",
+      "name": "Outreach and Prediction Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "career_growth": {
+      "agent_id": "69995b51bbc45d3372ca0a98",
+      "name": "Career Growth Agent",
+      "type": "independent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "auto_apply": {
+      "agent_id": "69995c2abdf6b4ca4c1bed9b",
+      "name": "Auto-Apply Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "candidate_screening": {
+      "agent_id": "69995c2aa63b170a3b816feb",
+      "name": "Candidate Screening Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    },
+    "learning_feedback": {
+      "agent_id": "69995c2a938bc0103dbe0c1f",
+      "name": "Learning Feedback Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4o"
+    }
+  },
+  "schedules": {
+    "job_match_daily": {
+      "schedule_id": "69995c3d399dfadeac37e21e",
+      "agent_id": "69995c29db37e68c87a52dee",
+      "cron": "0 8 * * *",
+      "timezone": "UTC",
+      "description": "Daily job search and matching at 8:00 AM UTC"
+    },
+    "auto_apply_daily": {
+      "schedule_id": "69995c3d399dfadeac37e21f",
+      "agent_id": "69995c2abdf6b4ca4c1bed9b",
+      "cron": "0 10 * * *",
+      "timezone": "UTC",
+      "description": "Daily auto-apply execution at 10:00 AM UTC"
+    },
+    "learning_feedback_weekly": {
+      "schedule_id": "69995c3d399dfadeac37e220",
+      "agent_id": "69995c2a938bc0103dbe0c1f",
+      "cron": "0 23 * * 0",
+      "timezone": "UTC",
+      "description": "Weekly learning feedback analysis on Sundays at 11:00 PM UTC"
+    }
+  }
+}

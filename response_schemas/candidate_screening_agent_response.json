@@ -1,0 +1,80 @@
+{
+  "agent_name": "Candidate Screening Agent",
+  "agent_id": "69995c2aa63b170a3b816feb",
+  "description": "For company recruiters: analyzes applicant pool against job requirements, generates AI ranking scores, skill gap analysis, skill heatmaps, and cultural fit heuristics. Manages applicant pipeline stages.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "total_screened": "number",
+      "shortlist_count": "number",
+      "candidates": [
+        {
+          "candidate_id": "string",
+          "name": "string",
+          "overall_score": "number",
+          "skills_match": "number",
+          "experience_score": "number",
+          "education_score": "number",
+          "cultural_fit_score": "number",
+          "skill_heatmap": [
+            {
+              "skill": "string",
+              "proficiency_level": "string"
+            }
+          ],
+          "skill_gaps": [
+            "string"
+          ],
+          "strengths": [
+            "string"
+          ],
+          "recommendation": "string",
+          "pipeline_stage": "string"
+        }
+      ],
+      "screening_summary": {
+        "top_candidate": "string",
+        "average_score": "number",
+        "skill_distribution": "string"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "total_screened": 0,
+      "shortlist_count": 0,
+      "candidates": [
+        {
+          "candidate_id": "sample string",
+          "name": "sample string",
+          "overall_score": 0,
+          "skills_match": 0,
+          "experience_score": 0,
+          "education_score": 0,
+          "cultural_fit_score": 0,
+          "skill_heatmap": [
+            {
+              "skill": "sample string",
+              "proficiency_level": "sample string"
+            }
+          ],
+          "skill_gaps": [
+            "sample string"
+          ],
+          "strengths": [
+            "sample string"
+          ],
+          "recommendation": "sample string",
+          "pipeline_stage": "sample string"
+        }
+      ],
+      "screening_summary": {
+        "top_candidate": "sample string",
+        "average_score": 0,
+        "skill_distribution": "sample string"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "agent_name": "Job Match Coordinator",
+  "agent_id": "69995c29db37e68c87a52dee",
+  "description": "Orchestrates job source aggregation and semantic matching pipeline. Routes user preferences to sub-agents, aggregates scored results into a unified ranked list with match breakdown.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "search_summary": {
+        "total_jobs_found": "number",
+        "strong_matches": "number",
+        "good_matches": "number",
+        "sources_searched": [
+          "string"
+        ]
+      },
+      "ranked_matches": [
+        {
+          "rank": "number",
+          "job_id": "string",
+          "title": "string",
+          "company": "string",
+          "location": "string",
+          "salary_range": "string",
+          "overall_score": "number",
+          "skills_score": "number",
+          "experience_score": "number",
+          "seniority_score": "number",
+          "location_score": "number",
+          "keyword_score": "number",
+          "match_tier": "string",
+          "key_factors": [
+            "string"
+          ],
+          "gaps": [
+            "string"
+          ],
+          "job_url": "string"
+        }
+      ],
+      "recommendations": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "search_summary": {
+        "total_jobs_found": 0,
+        "strong_matches": 0,
+        "good_matches": 0,
+        "sources_searched": [
+          "sample string"
+        ]
+      },
+      "ranked_matches": [
+        {
+          "rank": 0,
+          "job_id": "sample string",
+          "title": "sample string",
+          "company": "sample string",
+          "location": "sample string",
+          "salary_range": "sample string",
+          "overall_score": 0,
+          "skills_score": 0,
+          "experience_score": 0,
+          "seniority_score": 0,
+          "location_score": 0,
+          "keyword_score": 0,
+          "match_tier": "sample string",
+          "key_factors": [
+            "sample string"
+          ],
+          "gaps": [
+            "sample string"
+          ],
+          "job_url": "sample string"
+        }
+      ],
+      "recommendations": [
+        "sample string"
+      ]
+    }
+  }
+}

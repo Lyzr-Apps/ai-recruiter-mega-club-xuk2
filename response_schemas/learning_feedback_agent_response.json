@@ -1,0 +1,92 @@
+{
+  "agent_name": "Learning Feedback Agent",
+  "agent_id": "69995c2a938bc0103dbe0c1f",
+  "description": "Processes application outcome data (interviews received, rejections, offers) to adjust matching weights, resume suggestions, apply timing strategy, and outreach templates. Self-improving system.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "analysis_period": "string",
+      "outcomes_processed": "number",
+      "weight_adjustments": {
+        "skills_weight": "number",
+        "experience_weight": "number",
+        "seniority_weight": "number",
+        "location_weight": "number",
+        "keyword_weight": "number"
+      },
+      "resume_insights": [
+        {
+          "element": "string",
+          "impact_score": "number",
+          "recommendation": "string"
+        }
+      ],
+      "timing_analysis": {
+        "best_days": [
+          "string"
+        ],
+        "best_hours": [
+          "string"
+        ],
+        "response_rate_improvement": "number"
+      },
+      "outreach_effectiveness": {
+        "open_rate": "number",
+        "response_rate": "number",
+        "top_performing_template": "string",
+        "improvements": [
+          "string"
+        ]
+      },
+      "system_confidence": "number"
+    }
+  },
+  "example_response": {
+    "result": {
+      "analysis_period": "sample string",
+      "outcomes_processed": 0,
+      "weight_adjustments": {
+        "skills_weight": 0,
+        "experience_weight": 0,
+        "seniority_weight": 0,
+        "location_weight": 0,
+        "keyword_weight": 0
+      },
+      "resume_insights": [
+        {
+          "element": "sample string",
+          "impact_score": 0,
+          "recommendation": "sample string"
+        }
+      ],
+      "timing_analysis": {
+        "best_days": [
+          "sample string"
+        ],
+        "best_hours": [
+          "sample string"
+        ],
+        "response_rate_improvement": 0
+      },
+      "outreach_effectiveness": {
+        "open_rate": 0,
+        "response_rate": 0,
+        "top_performing_template": "sample string",
+        "improvements": [
+          "sample string"
+        ]
+      },
+      "system_confidence": 0
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
